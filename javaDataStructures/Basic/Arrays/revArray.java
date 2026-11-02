@@ -1,7 +1,8 @@
-package javaDataStructures.Arrays;
+package javaDataStructures.Basic.Arrays;
 
 import java.util.Scanner;
 
+//  ----------console input format size and data on next line separated spaces
 public class revArray
 {
     private static int[] reverseArray(int[] arr)
